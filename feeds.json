@@ -1,0 +1,98 @@
+[
+  {
+    "name": "Microsoft Power BI Blog",
+    "url": "https://powerbi.microsoft.com/en-us/blog/feed/"
+  },
+  {
+    "name": "Power BI Community Blog",
+    "url": "http://community.powerbi.com/oxcrx34285/rss/board?board.id=community_blog"
+  },
+  {
+    "name": "SQLBI",
+    "url": "https://www.sqlbi.com/feed/"
+  },
+  {
+    "name": "Chris Webb (Crossjoin)",
+    "url": "https://blog.crossjoin.co.uk/feed/"
+  },
+  {
+    "name": "RADACAD (Reza Rad & Leila Etaati)",
+    "url": "https://radacad.com/feed"
+  },
+  {
+    "name": "Curbal (Ruth Pozuelo Martinez)",
+    "url": "https://curbal.com/feed"
+  },
+  {
+    "name": "DataChant (Gil Raviv)",
+    "url": "https://datachant.com/feed/"
+  },
+  {
+    "name": "Guy in a Cube (Blog)",
+    "url": "https://guyinacube.com/feed/"
+  },
+  {
+    "name": "Enterprise DNA Blog",
+    "url": "https://blog.enterprisedna.co/feed/"
+  },
+  {
+    "name": "Power Query Training (Ken Puls)",
+    "url": "https://www.excelguru.ca/blog/feed/"
+  },
+  {
+    "name": "PowerBI Tips",
+    "url": "https://powerbi.tips/feed/"
+  },
+  {
+    "name": "Excelerator BI (Matt Allington)",
+    "url": "https://exceleratorbi.com.au/feed/"
+  },
+  {
+    "name": "BIDN (Business Intelligence Development Network)",
+    "url": "https://bidn.com/feed/"
+  },
+  {
+    "name": "Kasper On BI (Kasper de Jonge)",
+    "url": "https://www.kasperonbi.com/feed/"
+  },
+  {
+    "name": "DataVeld (Greg Deckler)",
+    "url": "https://dataveld.com/feed/"
+  },
+  {
+    "name": "Data Goblins (Phil Seamark)",
+    "url": "https://dax.tips/feed/"
+  },
+  {
+    "name": "Analytics Vidhya — Power BI",
+    "url": "https://www.analyticsvidhya.com/blog/category/business-intelligence/feed/"
+  },
+  {
+    "name": "BI Insight (SQLBI articles mirror)",
+    "url": "https://biinsight.com/feed/"
+  },
+  {
+    "name": "Power BI MVP Blog (various authors)",
+    "url": "https://community.fabric.microsoft.com/t5/Community-Blog/bg-p/community_blog/label-name/power%20bi/rss"
+  },
+  {
+    "name": "Data Bear (Johann de Wet)",
+    "url": "https://databear.com/feed/"
+  },
+  {
+    "name": "DataVeld — Power BI DAX examples",
+    "url": "https://dataveld.com/category/power-bi/feed/"
+  },
+  {
+    "name": "Global Power BI User Group",
+    "url": "https://www.powerbiug.com/blogs/rss?CommunityKey=7e6535d6-6c35-4d8a-bb16-8c5f7f0f6608"
+  },
+  {
+    "name": "PowerBI Weekly Newsletter (curated)",
+    "url": "https://powerbiweekly.info/feed/"
+  },
+  {
+    "name": "P3 Adaptive (former PowerPivotPro)",
+    "url": "https://p3adaptive.com/feed/"
+  }
+]
